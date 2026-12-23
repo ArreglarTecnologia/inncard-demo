@@ -1,5 +1,5 @@
-:HL["/inncard-demo/_next/static/chunks/0ze6pyvrkzo8k.css","style"]
+:HL["/inncard-demo/_next/static/chunks/3a-cr9bsti328.css","style"]
 :HL["/inncard-demo/_next/static/media/instrument_sans_latin_wght_normal-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"politica-de-privacidade","h":96,"c":"$Q2"}]]
-0:{"b":"Rv2gmge4Gjtppn3eIUX5P","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"lRMsn1ZtvdjN_z_tTM5LG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
