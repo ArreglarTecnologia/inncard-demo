@@ -2,4 +2,4 @@
 :HL["/inncard-demo/_next/static/media/instrument_sans_latin_wght_normal-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"politica-de-privacidade","h":96,"c":"$Q2"}]]
-0:{"b":"w_XEtvmr0mtTrok_SUXrl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"dPKY-pHStridqyNczJFao","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
