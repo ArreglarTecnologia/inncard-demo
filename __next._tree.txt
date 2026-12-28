@@ -1,4 +1,4 @@
 :HL["/inncard-demo/_next/static/chunks/0qd5ih6b70ius.css","style"]
 :HL["/inncard-demo/_next/static/media/instrument_sans_latin_wght_normal-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"-drFmEDX8fTzjW-k5WEJ9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"46PaneoXxihzUZRO4NiH8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
