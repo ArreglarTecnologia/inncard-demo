@@ -1,7 +1,7 @@
 :HL["/inncard-demo/_next/static/chunks/0qd5ih6b70ius.css","style"]
 :HL["/inncard-demo/_next/static/media/instrument_sans_latin_wght_normal-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/inncard-demo/_next/static/chunks/1q7_sjdl_18ua.css","style"]
-:HL["/inncard-demo/_next/static/chunks/1k2tt7gshzx61.css","style"]
+:HL["/inncard-demo/_next/static/chunks/0rrsi2dji7otn.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"painel","h":96,"c":"$Q2"}]]
-0:{"b":"L0RQ4qnIgVCbuk2IrxoFe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"CA29hchRcBZE6kybmrlLq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
